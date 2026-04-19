@@ -1,5 +1,3 @@
-# Arquitectura: Resolución de Causas Raíz (Causa 2 y 3)
-
 Este sistema utiliza un pipeline orquestado de 9 agentes basados en Claude (Haiku, Sonnet, Opus) para transformar peticiones ciudadanas en lenguaje natural en expedientes estructurados y accionables, resolviendo las ineficiencias críticas detectadas en el proceso actual.
 
 ---
