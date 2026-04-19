@@ -1,5 +1,3 @@
-# Marco Legal y Ética
-
 Este sistema no busca reemplazar el juicio humano, sino optimizar la carga operativa para que los funcionarios puedan concentrarse en la revisión técnica y jurídica.
 
 ## Restricciones de Diseño
